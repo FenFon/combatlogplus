@@ -1,6 +1,7 @@
 package dev.fenfon.combatlogplus;
 
 import dev.fenfon.combatlogplus.commands.MainCommand;
+import dev.fenfon.combatlogplus.listeners.BlockedListeners;
 import dev.fenfon.combatlogplus.listeners.DamageListeners;
 import dev.fenfon.combatlogplus.listeners.ProtectedListeners;
 import dev.fenfon.combatlogplus.managers.CombatManager;
@@ -33,6 +34,7 @@ public class Main extends JavaPlugin {
 
         Bukkit.getPluginManager().registerEvents(new DamageListeners(combatManager, this, timeGetter), this);
         Bukkit.getPluginManager().registerEvents(new ProtectedListeners(this, combatManager), this);
+        Bukkit.getPluginManager().registerEvents(new BlockedListeners(this, combatManager), this);
 
 
         getCommand("combatlogplus").setExecutor(new MainCommand(this));
