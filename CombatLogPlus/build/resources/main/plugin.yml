@@ -1,0 +1,16 @@
+name: CombatLogPlus
+version: '1.1'
+main: dev.fenfon.combatlogplus.Main
+api-version: '1.21'
+author: fenfon
+
+commands:
+  combatlogplus:
+    description: Main command
+    aliases: cbp
+
+permissions:
+  combatlogplus.bypass:
+    default: op
+  combatlogplus.admin:
+    default: op
