@@ -40,11 +40,9 @@ features:
     # true = blocked
     teleport: true
     #flight: true
-    #elytra
-    #jump
-    #eat
-    #swim
-    #chat
+    elytra: true
+    eat: true
+    chat: = true
 
 # ActionBar configuration
 actionBar:
